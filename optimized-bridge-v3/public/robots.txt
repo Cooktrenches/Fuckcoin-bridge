@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# FUCKCOIN Bridge - Official LayerZero V2 Bridge
+# Security: This is a legitimate DeFi application
+# Contact: team@fuckcoin.com
+
+Sitemap: https://bridgefuckcoin.app/sitemap.xml

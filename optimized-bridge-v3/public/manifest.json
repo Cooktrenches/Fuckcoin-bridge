@@ -1,0 +1,27 @@
+{
+  "name": "FUCKCOIN Bridge - Official Cross-Chain Bridge",
+  "short_name": "FUCKCOIN Bridge",
+  "description": "Official LayerZero V2 powered bridge for FUCKCOIN tokens between Solana and Base networks",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "categories": ["finance", "productivity"],
+  "lang": "en",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png", 
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
